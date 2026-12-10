@@ -5,6 +5,6 @@
  date =              "19th C."
  style =             "Classical"
  source =            "First edition facsimile"
- copyright =	     "Creative Commons Attribution-ShareAlike 2.5"
+ copyright =	     "CC-BY-SA-2.5"
  
  footer = "Mutopia-2006/01/01-999"

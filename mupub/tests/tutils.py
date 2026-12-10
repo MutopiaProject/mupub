@@ -13,8 +13,8 @@ _TEST_DB = {
     'instrument': ['Guitar', 'Piano',],
     'style': ['Classical', 'Romantic',],
     'composer': ['SorF', 'AguadoD', 'GiuilianiM',],
-    'license': ['Creative Commons Attribution 3.0',
-                'Creative Commons Attribution 4.0', ],
+    'license': ['CC-BY-3.0',
+                'CC-BY-4.0', ],
 }
 
 def getTestDB():

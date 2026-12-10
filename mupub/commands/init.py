@@ -43,15 +43,15 @@ def _q_int(category, key, qstr):
 # Licenses are not available from datafiles so they are initialized
 # with these values. See _db_sync().
 _LICENSES = [
-    'Creative Commons Attribution 2.5',
-    'Creative Commons Attribution 3.0',
-    'Creative Commons Attribution 4.0',
-    'Creative Commons Attribution-ShareAlike',
-    'Creative Commons Attribution-ShareAlike 2.0',
-    'Creative Commons Attribution-ShareAlike 2.5',
-    'Creative Commons Attribution-ShareAlike 3.0',
-    'Creative Commons Attribution-ShareAlike 4.0',
-    'Public Domain',
+    'CC-BY-2.5',
+    'CC-BY-3.0',
+    'CC-BY-4.0',
+    'CC-BY-SA-2.0',
+    'CC-BY-SA-2.5',
+    'CC-BY-SA-3.0',
+    'CC-BY-SA-4.0',
+    'CC-PDDC',
+    'CC0-1.0',
 ]
 
 # The local database definition, tuples are (table-name,key-name):
@@ -129,6 +129,7 @@ def _db_sync(local_conn):
     logger = logging.getLogger(__name__)
 
     lice_insert = _INSERT.format('licenses','license')
+    local_conn.execute('DELETE FROM licenses')
     for lice in _LICENSES:
         local_conn.execute(lice_insert, (lice,))
     datadir = os.path.expanduser(mupub.CONFIG_DICT['common']['datafiles'].strip())
