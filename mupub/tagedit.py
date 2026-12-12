@@ -59,37 +59,22 @@ class LilyURL():
         return '©\" {0} \"'.format(year)
 
 
-# Make a license dictionary for their corresponding url definition
-# structures.
+# Make a license dictionary, keyed by SPDX identifier, for their
+# corresponding url definition structures.
 _LICENSES = {
-    'Public Domain': LilyURL(
+    'CC-PDDC': LilyURL(
         '#"http://creativecommons.org/licenses/publicdomain"',
         'public domain'),
-    'Creative Commons Attribution 2.5': LilyURL(
-        '#"http://creativecommons.org/licenses/by/2.5"',
-        '"Creative Commons Attribution 2.5 (Unported) License"'),
-    'Creative Commons Attribution 3.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by/3.0"',
-        '"Creative Commons Attribution 3.0 (Unported) License"'),
-    'Creative Commons Attribution 4.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by/4.0"',
-        '"Creative Commons Attribution 4.0 (Unported) License"'),
-    'Creative Commons Attribution-ShareAlike 2.5': LilyURL(
-        '#"http://creativecommons.org/licenses/by-sa/2.5/"',
-        '"Creative Commons Attribution ShareAlike 2.5 (Unported) License"'),
-    'Creative Commons Attribution-ShareAlike 3.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by-sa/3.0/"',
-        '"Creative Commons Attribution ShareAlike 3.0 (Unported) License"'),
-    'Creative Commons Attribution 4.0': LilyURL(
+    'CC-BY-4.0': LilyURL(
         '#"http://creativecommons.org/licenses/by/4.0/"',
         '"Creative Commons Attribution 4.0 International License"'),
-    'Creative Commons Attribution-ShareAlike 4.0': LilyURL(
+    'CC-BY-SA-4.0': LilyURL(
         '#"http://creativecommons.org/licenses/by-sa/4.0/"',
         '"Creative Commons Attribution ShareAlike 4.0 International License"'),
-    'Creative Commons Public Domain Dedication 1.0': LilyURL(
+    'CC0-1.0': LilyURL(
         '#"http://creativecommons.org/publicdomain/zero/1.0/"',
         ' "Creative Commons Public Domain Dedication 1.0 (CC0 Universal)"'),
-    'Creative Commons Public Domain Mark 1.0': LilyURL(
+    'CC-PDM-1.0': LilyURL(
         '#"http://creativecommons.org/publicdomain/mark/1.0/"',
         '"Creative Commons Public Domain Mark 1.0"'),
 }
