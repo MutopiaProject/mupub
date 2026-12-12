@@ -65,24 +65,9 @@ _LICENSES = {
     'CC-PDDC': LilyURL(
         '#"http://creativecommons.org/licenses/publicdomain"',
         'public domain'),
-    'CC-BY-2.5': LilyURL(
-        '#"http://creativecommons.org/licenses/by/2.5"',
-        '"Creative Commons Attribution 2.5 (Unported) License"'),
-    'CC-BY-3.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by/3.0"',
-        '"Creative Commons Attribution 3.0 (Unported) License"'),
     'CC-BY-4.0': LilyURL(
         '#"http://creativecommons.org/licenses/by/4.0/"',
         '"Creative Commons Attribution 4.0 International License"'),
-    'CC-BY-SA-2.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by-sa/2.0/"',
-        '"Creative Commons Attribution ShareAlike 2.0 Generic License"'),
-    'CC-BY-SA-2.5': LilyURL(
-        '#"http://creativecommons.org/licenses/by-sa/2.5/"',
-        '"Creative Commons Attribution ShareAlike 2.5 (Unported) License"'),
-    'CC-BY-SA-3.0': LilyURL(
-        '#"http://creativecommons.org/licenses/by-sa/3.0/"',
-        '"Creative Commons Attribution ShareAlike 3.0 (Unported) License"'),
     'CC-BY-SA-4.0': LilyURL(
         '#"http://creativecommons.org/licenses/by-sa/4.0/"',
         '"Creative Commons Attribution ShareAlike 4.0 International License"'),

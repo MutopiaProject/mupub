@@ -43,12 +43,7 @@ def _q_int(category, key, qstr):
 # Licenses are not available from datafiles so they are initialized
 # with these values. See _db_sync().
 _LICENSES = [
-    'CC-BY-2.5',
-    'CC-BY-3.0',
     'CC-BY-4.0',
-    'CC-BY-SA-2.0',
-    'CC-BY-SA-2.5',
-    'CC-BY-SA-3.0',
     'CC-BY-SA-4.0',
     'CC-PDDC',
     'CC0-1.0',
